@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Emanuel Manu — Director of Marketing</title>
+    <meta
+      name="description"
+      content="Director of Marketing — DTC and e-commerce. 1L Family, Cuatro Supply."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="figma-home">
+    <header class="site-header">
+      <div class="site-header__inner figma-header-inner">
+        <div class="site-brand">
+          <a class="site-mark no-underline" href="index.html">
+            <img src="assets/images/1l-family-logo.png" alt="1L Family — Home" />
+          </a>
+        </div>
+        <nav aria-label="Primary">
+          <ul class="site-nav site-nav--home">
+            <li><a class="no-underline" href="#work">Work</a></li>
+            <li><a class="no-underline" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="figma-page">
+      <div class="figma-page__inset">
+        <section class="intro-spread intro-spread--viewport" aria-labelledby="intro-heading">
+          <div class="intro-spread__copy">
+            <p class="intro-spread__eyebrow">Atlanta · 1L Family · Flight Performance</p>
+            <h1 id="intro-heading" class="intro-spread__identity">
+              <span class="intro-spread__name">Emanuel Manu</span>
+              <span class="display-xl display-xl--home">
+                Director<br />
+                of<br />
+                Marketing
+              </span>
+            </h1>
+            <p class="intro-spread__lede">
+              Marketing leader with 6+ years across performance, lifecycle, brand, and creative for DTC and
+              e-commerce. Built brands and campaigns that convert — from $100M+ agency portfolios to owned
+              businesses doing seven-figure gross revenue work.
+            </p>
+          </div>
+          <img
+            class="intro-spread__photo"
+            src="assets/images/headshot/emanuel-manu.jpg"
+            alt="Emanuel Manu"
+            width="1200"
+            height="1600"
+          />
+        </section>
+
+        <section id="work" class="home-work" aria-labelledby="work-heading">
+          <h2 id="work-heading" class="visually-hidden">Work</h2>
+          <div class="work-editorial__grid home-work__grid">
+            <a class="work-editorial__item" href="work/nootrient.html">
+              <img src="assets/images/nootrient/page-2.png" alt="Nootrient integrated campaign" />
+              <div class="work-editorial__meta">
+                <h3 class="work-editorial__title">Nootrient</h3>
+                <p class="work-editorial__result">45-day integrated case study · client work</p>
+              </div>
+            </a>
+            <a class="work-editorial__item" href="work/cuatro.html">
+              <img class="work-editorial__logo" src="assets/images/cuatro/logo.jpg" alt="Cuatro Supply" />
+              <div class="work-editorial__meta">
+                <h3 class="work-editorial__title">Cuatro Supply</h3>
+                <p class="work-editorial__result">129% YoY gross sales · site, email, campaigns</p>
+              </div>
+            </a>
+            <a class="work-editorial__item" href="work/supply-pack.html">
+              <img src="assets/images/supply-pack/logo.jpg" alt="The Supply Pack" />
+              <div class="work-editorial__meta">
+                <h3 class="work-editorial__title">The Supply Pack</h3>
+                <p class="work-editorial__result">DTC conversion · offer and merchandising</p>
+              </div>
+            </a>
+            <a class="work-editorial__item" href="work/brand-systems.html">
+              <img src="assets/images/brand-systems/aa-1.png" alt="Brand systems" />
+              <div class="work-editorial__meta">
+                <h3 class="work-editorial__title">Brand systems</h3>
+                <p class="work-editorial__result">AA · Making No Promises · 1L Family kits</p>
+              </div>
+            </a>
+          </div>
+        </section>
+
+        <section id="contact" class="home-contact" aria-labelledby="contact-heading">
+          <header class="home-contact__head">
+            <p class="case-section__label">Contact</p>
+            <h2 id="contact-heading" class="case-section__title">Get in touch</h2>
+          </header>
+          <ul class="home-contact__links">
+            <li>
+              <a class="text-link" href="mailto:Emanuelkmanu@gmail.com">Emanuelkmanu@gmail.com</a>
+            </li>
+            <li>
+              <a
+                class="text-link"
+                href="https://www.linkedin.com/in/emanuel-m-39b0a0140/"
+                rel="noopener noreferrer"
+                >LinkedIn</a
+              >
+            </li>
+          </ul>
+        </section>
+      </div>
+    </main>
+
+    <footer class="figma-footer">
+      <p>© <span id="year"></span> Emanuel Manu</p>
+    </footer>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
