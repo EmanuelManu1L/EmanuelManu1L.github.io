@@ -1179,6 +1179,7 @@ body.figma-home .intro-spread__photo {
   position: relative;
   overflow: hidden;
   background: #f4f4f4;
+  min-width: 0;
 }
 
 .figma-frame img {
@@ -1197,12 +1198,15 @@ body.figma-home .intro-spread__photo {
   display: flex;
   align-items: stretch;
   gap: calc(24 / 1334 * 100%);
+  min-width: 0;
 }
 
 .figma-trio__cols {
-  flex: 0 0 calc(972 / 1334 * 100%);
+  flex: 0 1 calc(972 / 1334 * 100%);
+  max-width: calc(972 / 1334 * 100%);
+  min-width: 0;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: calc(18 / 972 * 100%);
   align-items: stretch;
 }
@@ -1461,6 +1465,7 @@ body.project-case .site-footer {
   .figma-trio__cols {
     flex: none;
     width: 100%;
+    max-width: none;
   }
 
   .figma-trio__aside {
