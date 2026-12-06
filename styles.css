@@ -5,9 +5,9 @@
   --rule: rgba(10, 10, 10, 0.22);
   --max: min(1720px, 100%);
   --pad: clamp(2rem, 5vw, 4.5rem);
-  --display: clamp(4.25rem, 12vw, 10rem);
-  --display-md: clamp(3rem, 7.5vw, 6.5rem);
-  --section: clamp(2.5rem, 6vw, 4.5rem);
+  --display: clamp(4rem, 11.5vw, 9.5rem);
+  --display-md: clamp(2.75rem, 7vw, 6rem);
+  --section: clamp(2.25rem, 5.5vw, 4rem);
 }
 
 *,
@@ -19,7 +19,7 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 3.75rem;
-  font-size: 18px;
+  font-size: 16px;
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
 }
@@ -1196,7 +1196,7 @@ body.figma-home .intro-spread__photo {
 
 .figma-trio {
   display: flex;
-  align-items: stretch;
+  align-items: flex-start;
   gap: calc(24 / 1334 * 100%);
   min-width: 0;
 }
@@ -1208,7 +1208,19 @@ body.figma-home .intro-spread__photo {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: calc(18 / 972 * 100%);
-  align-items: stretch;
+  align-items: start;
+}
+
+.figma-trio__cols .figma-frame {
+  width: 100%;
+  height: auto;
+}
+
+.figma-trio__cols .figma-frame img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 9 / 16;
+  object-fit: cover;
 }
 
 .figma-trio__aside {
@@ -1534,7 +1546,7 @@ body.project-case .site-footer {
 /* ——— Mobile system (phone + small tablet) ——— */
 @media (max-width: 720px) {
   html {
-    font-size: 17px;
+    font-size: 16px;
   }
 
   body {
