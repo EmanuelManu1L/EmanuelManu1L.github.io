@@ -1,8 +1,11 @@
 :root {
-  --bg: #ffffff;
-  --text: #0a0a0a;
-  --muted: #5a5a5a;
-  --rule: rgba(10, 10, 10, 0.22);
+  --bg: #f6f3ee;
+  --text: #161513;
+  --muted: #6b6560;
+  --rule: rgba(22, 21, 19, 0.14);
+  --accent: #c4842a;
+  --surface: #ffffff;
+  --well: #ebe6de;
   --max: min(1720px, 100%);
   --pad: clamp(2rem, 5vw, 4.5rem);
   --display: clamp(4.25rem, 12vw, 10rem);
@@ -40,6 +43,10 @@ img {
   display: block;
 }
 
+figure {
+  margin: 0;
+}
+
 a {
   color: inherit;
   text-underline-offset: 0.2em;
@@ -47,6 +54,7 @@ a {
 
 a.text-link {
   text-decoration: underline;
+  text-decoration-color: var(--accent);
 }
 
 a.text-link:hover,
@@ -216,7 +224,7 @@ main.page-main {
   letter-spacing: 0.14em;
   text-transform: uppercase;
   font-weight: 700;
-  color: var(--text);
+  color: var(--accent);
 }
 
 .intro-spread__identity {
@@ -280,6 +288,7 @@ main.page-main {
   letter-spacing: -0.02em;
   line-height: 1;
   margin: 0 0 0.5rem;
+  color: var(--accent);
 }
 
 .proof-strip__label {
@@ -686,6 +695,7 @@ main.page-main {
   letter-spacing: -0.02em;
   margin: 0 0 0.35rem;
   line-height: 1;
+  color: var(--accent);
 }
 
 .metric-strip__label {
@@ -782,6 +792,7 @@ main.page-main {
 
 .phone-frame {
   width: min(360px, 100%);
+  margin: 0;
 }
 
 .phone-frame figcaption {
@@ -813,6 +824,9 @@ main.page-main {
 .phone-row .phone-frame img {
   width: 100%;
   height: auto;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  box-shadow: 0 4px 22px rgba(22, 21, 19, 0.08);
 }
 
 .narrative-grid p {
@@ -1050,6 +1064,9 @@ body.figma-home .intro-spread__photo {
   height: auto;
   aspect-ratio: 551 / 310;
   object-fit: cover;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  box-shadow: 0 4px 22px rgba(22, 21, 19, 0.08);
 }
 
 .home-work .work-editorial__logo {
@@ -1137,6 +1154,7 @@ body.figma-home .intro-spread__photo {
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
+  color: var(--accent);
 }
 
 .cuatro-section__title,
@@ -1173,7 +1191,7 @@ body.figma-home .intro-spread__photo {
 .figma-frame {
   position: relative;
   overflow: hidden;
-  background: #f4f4f4;
+  background: var(--well);
 }
 
 .figma-frame img {
@@ -1240,7 +1258,7 @@ body.figma-home .intro-spread__photo {
 .figma-tote__left img {
   object-fit: contain;
   object-position: center bottom;
-  background: #f4f4f4;
+  background: var(--well);
 }
 
 .figma-tote__center {
@@ -1248,7 +1266,7 @@ body.figma-home .intro-spread__photo {
   flex-direction: column;
   gap: 0;
   overflow: hidden;
-  background: #f4f4f4;
+  background: var(--well);
 }
 
 .figma-tote__split {
@@ -1805,6 +1823,12 @@ body.project-case .site-footer {
   .phone-row {
     grid-template-columns: 1fr;
     gap: 1.25rem;
+  }
+
+  .phone-row .phone-frame {
+    max-width: 26rem;
+    margin-inline: auto;
+    width: 100%;
   }
 
   .figma-email {
