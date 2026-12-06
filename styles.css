@@ -1,11 +1,8 @@
 :root {
-  --bg: #f6f3ee;
-  --text: #161513;
-  --muted: #6b6560;
-  --rule: rgba(22, 21, 19, 0.14);
-  --accent: #c4842a;
-  --surface: #ffffff;
-  --well: #ebe6de;
+  --bg: #ffffff;
+  --text: #0a0a0a;
+  --muted: #5a5a5a;
+  --rule: rgba(10, 10, 10, 0.22);
   --max: min(1720px, 100%);
   --pad: clamp(2rem, 5vw, 4.5rem);
   --display: clamp(4.25rem, 12vw, 10rem);
@@ -54,7 +51,6 @@ a {
 
 a.text-link {
   text-decoration: underline;
-  text-decoration-color: var(--accent);
 }
 
 a.text-link:hover,
@@ -224,7 +220,7 @@ main.page-main {
   letter-spacing: 0.14em;
   text-transform: uppercase;
   font-weight: 700;
-  color: var(--accent);
+  color: var(--text);
 }
 
 .intro-spread__identity {
@@ -288,7 +284,6 @@ main.page-main {
   letter-spacing: -0.02em;
   line-height: 1;
   margin: 0 0 0.5rem;
-  color: var(--accent);
 }
 
 .proof-strip__label {
@@ -695,7 +690,6 @@ main.page-main {
   letter-spacing: -0.02em;
   margin: 0 0 0.35rem;
   line-height: 1;
-  color: var(--accent);
 }
 
 .metric-strip__label {
@@ -824,9 +818,6 @@ main.page-main {
 .phone-row .phone-frame img {
   width: 100%;
   height: auto;
-  background: var(--surface);
-  border: 1px solid var(--rule);
-  box-shadow: 0 4px 22px rgba(22, 21, 19, 0.08);
 }
 
 .narrative-grid p {
@@ -1064,9 +1055,6 @@ body.figma-home .intro-spread__photo {
   height: auto;
   aspect-ratio: 551 / 310;
   object-fit: cover;
-  background: var(--surface);
-  border: 1px solid var(--rule);
-  box-shadow: 0 4px 22px rgba(22, 21, 19, 0.08);
 }
 
 .home-work .work-editorial__logo {
@@ -1154,7 +1142,6 @@ body.figma-home .intro-spread__photo {
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--accent);
 }
 
 .cuatro-section__title,
@@ -1191,7 +1178,7 @@ body.figma-home .intro-spread__photo {
 .figma-frame {
   position: relative;
   overflow: hidden;
-  background: var(--well);
+  background: #f4f4f4;
 }
 
 .figma-frame img {
@@ -1258,7 +1245,7 @@ body.figma-home .intro-spread__photo {
 .figma-tote__left img {
   object-fit: contain;
   object-position: center bottom;
-  background: var(--well);
+  background: #f4f4f4;
 }
 
 .figma-tote__center {
@@ -1266,7 +1253,7 @@ body.figma-home .intro-spread__photo {
   flex-direction: column;
   gap: 0;
   overflow: hidden;
-  background: var(--well);
+  background: #f4f4f4;
 }
 
 .figma-tote__split {
